@@ -1,5 +1,7 @@
 # zrtnb6 Homebrew Tap
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Homebrew casks for apps by [zrtnb6](https://github.com/zrtnb6).
 
 ## Radar
